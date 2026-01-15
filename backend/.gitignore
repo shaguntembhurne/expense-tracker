@@ -1,0 +1,19 @@
+# Environment variables
+.env
+.env.local
+
+# Service account keys - NEVER commit these!
+serviceAccountKey.json
+firebase-service-account.json
+**/serviceAccountKey.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django
+*.log
+db.sqlite3
+db.sqlite3-journal
+
